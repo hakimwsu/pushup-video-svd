@@ -1,11 +1,13 @@
 Code and source map - MATH 300 SVD project
-Checked November 20, 2026
+Checked December 11, 2026
 
 The project uses these mathematical and software references, with substantial
 OpenAI Codex assistance and recorded Copilot use. See ../AI_USE_RECORD.txt for
 the recorded contributions. The earlier no-AI statement was inaccurate.
 
 Read this alongside report/svd_project.pdf and work/practice.py.
+CODE_SOURCE_GUIDE.md adds clickable source/code links and covers both figure
+builders, runtime helpers, data loading/export, and project-specific choices.
 Line numbers refer to the December 8, 239-line practice.py and may move after edits.
 The report contains in-text citation numbers. This guide adds the code locations
 and explains what each source actually supports.
